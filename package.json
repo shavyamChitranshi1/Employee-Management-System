@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "name": "crud-opertaion",
   "version": "0.1.0",
   "private": true,
@@ -36,5 +37,22 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+=======
+  "name": "backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mysql2": "^3.16.0"
+>>>>>>> 2107570da95a650a3545c09065e75878cdec79ff
   }
 }
